@@ -1,0 +1,26 @@
+.button {
+  color: var(--color-main);
+  background-color: transparent;
+  border: 1px solid currentColor;
+  border-radius: 0.4rem;
+  padding: 0.8rem 0.8rem;
+  cursor: pointer;
+  transition: all 0.3s;
+
+  &:hover {
+    background-color: var(--color-main);
+    color: white;
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+    background-color: transparent;
+    color: var(--color-main);
+  }
+
+  &:disabled:hover {
+    background-color: transparent;
+    color: var(--color-main);
+  }
+}

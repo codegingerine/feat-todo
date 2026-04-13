@@ -1,0 +1,23 @@
+:root {
+  --color-main: #3498db;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  /* 62.5% of 16px is 10px */
+  font-size: 62.5%;
+}
+
+body {
+  font-family: Helvetica, sans-serif;
+  background-color: var(--color-main);
+  font-size: 1.6rem;
+  line-height: 1.5;
+  display: flex;
+  justify-content: center;
+  padding-top: 3.2rem;
+}
