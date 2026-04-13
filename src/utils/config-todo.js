@@ -3,4 +3,4 @@ export const INITIAL_TODOS = [
   { name: "Wyrzucić śmieci", done: false, id: 2 },
 ];
 
-export const HEADER_TITLE = "Do zrobienia";
+export const HEADER_TITLE = "Lista zadań";
